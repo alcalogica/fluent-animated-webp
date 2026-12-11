@@ -1,0 +1,2688 @@
+{
+  "metadata": {
+    "name": "Microsoft Fluent Animated Emoji",
+    "author": "Microsoft Corporation",
+    "description": "Анимирани Fluent емоджита, преоразмерени и конвертирани в WebP за използване във форумни публикации и локална визуална замяна.",
+    "source": "https://github.com/microsoft/fluentui-emoji-animated",
+    "assetsUrl": "https://github.com/alcalogica/fluent-animated-webp",
+    "license": "MIT",
+    "licenseName": "MIT License",
+    "licenseUrl": "https://github.com/microsoft/fluentui-emoji-animated/blob/main/LICENSE",
+    "licenseFile": "LICENSE",
+    "creditsFile": "CREDITS.txt",
+    "readmeFile": "README.md",
+    "creditsUrl": "https://github.com/alcalogica/fluent-animated-webp/blob/v1.0.0/CREDITS.txt",
+    "modifications": "Подбор, пропорционално преоразмеряване и конвертиране в WebP от alcalogica.",
+    "licenseScope": "Лицензът се отнася до изображенията, а не до независимия код на разширението.",
+    "notice": "JSON пакетът съдържа само URL препратки. При разпространение на копия от изображенията се запазват оригиналното уведомление за авторските права и MIT лицензът.",
+    "catalogUrl": "https://ext.freedev.app/emoji-packs",
+    "language": "en",
+    "count": 444
+  },
+  "emojis": [
+    {
+      "id": 1,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/grinning_face_animated.webp",
+      "title": "Grinning face"
+    },
+    {
+      "id": 2,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/grinning_face_with_big_eyes_animated.webp",
+      "title": "Grinning face with big eyes"
+    },
+    {
+      "id": 3,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/grinning_face_with_smiling_eyes_animated.webp",
+      "title": "Grinning face with smiling eyes"
+    },
+    {
+      "id": 4,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/beaming_face_with_smiling_eyes_animated.webp",
+      "title": "Beaming face with smiling eyes"
+    },
+    {
+      "id": 5,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/grinning_squinting_face_animated.webp",
+      "title": "Grinning squinting face"
+    },
+    {
+      "id": 6,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/grinning_face_with_sweat_animated.webp",
+      "title": "Grinning face with sweat"
+    },
+    {
+      "id": 7,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/rolling_on_the_floor_laughing_animated.webp",
+      "title": "Rolling on the floor laughing"
+    },
+    {
+      "id": 8,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/face_with_tears_of_joy_animated.webp",
+      "title": "Face with tears of joy"
+    },
+    {
+      "id": 9,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/slightly_smiling_face_animated.webp",
+      "title": "Slightly smiling face"
+    },
+    {
+      "id": 10,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/upside-down_face_animated.webp",
+      "title": "Upside-down face"
+    },
+    {
+      "id": 11,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/melting_face_animated.webp",
+      "title": "Melting face"
+    },
+    {
+      "id": 12,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/winking_face_animated.webp",
+      "title": "Winking face"
+    },
+    {
+      "id": 13,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/smiling_face_with_smiling_eyes_animated.webp",
+      "title": "Smiling face with smiling eyes"
+    },
+    {
+      "id": 14,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/smiling_face_with_halo_animated.webp",
+      "title": "Smiling face with halo"
+    },
+    {
+      "id": 15,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/smiling_face_with_hearts_animated.webp",
+      "title": "Smiling face with hearts"
+    },
+    {
+      "id": 16,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/smiling_face_with_heart-eyes_animated.webp",
+      "title": "Smiling face with heart-eyes"
+    },
+    {
+      "id": 17,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/star-struck_animated.webp",
+      "title": "Star-struck"
+    },
+    {
+      "id": 18,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/face_blowing_a_kiss_animated.webp",
+      "title": "Face blowing a kiss"
+    },
+    {
+      "id": 19,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/kissing_face_animated.webp",
+      "title": "Kissing face"
+    },
+    {
+      "id": 20,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/smiling_face_animated.webp",
+      "title": "Smiling face"
+    },
+    {
+      "id": 21,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/kissing_face_with_closed_eyes_animated.webp",
+      "title": "Kissing face with closed eyes"
+    },
+    {
+      "id": 22,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/kissing_face_with_smiling_eyes_animated.webp",
+      "title": "Kissing face with smiling eyes"
+    },
+    {
+      "id": 23,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/smiling_face_with_tear_animated.webp",
+      "title": "Smiling face with tear"
+    },
+    {
+      "id": 24,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/face_savoring_food_animated.webp",
+      "title": "Face savoring food"
+    },
+    {
+      "id": 25,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/face_with_tongue_animated.webp",
+      "title": "Face with tongue"
+    },
+    {
+      "id": 26,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/winking_face_with_tongue_animated.webp",
+      "title": "Winking face with tongue"
+    },
+    {
+      "id": 27,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/zany_face_animated.webp",
+      "title": "Zany face"
+    },
+    {
+      "id": 28,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/squinting_face_with_tongue_animated.webp",
+      "title": "Squinting face with tongue"
+    },
+    {
+      "id": 29,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/money-mouth_face_animated.webp",
+      "title": "Money-mouth face"
+    },
+    {
+      "id": 30,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/hugging_face_animated.webp",
+      "title": "Hugging face"
+    },
+    {
+      "id": 31,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/face_with_hand_over_mouth_animated.webp",
+      "title": "Face with hand over mouth"
+    },
+    {
+      "id": 32,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/face_with_open_eyes_and_hand_over_mouth_animated.webp",
+      "title": "Face with open eyes and hand over mouth"
+    },
+    {
+      "id": 33,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/shushing_face_animated.webp",
+      "title": "Shushing face"
+    },
+    {
+      "id": 34,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/thinking_face_animated.webp",
+      "title": "Thinking face"
+    },
+    {
+      "id": 35,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/zipper-mouth_face_animated.webp",
+      "title": "Zipper-mouth face"
+    },
+    {
+      "id": 36,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/face_with_raised_eyebrow_animated.webp",
+      "title": "Face with raised eyebrow"
+    },
+    {
+      "id": 37,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/neutral_face_animated.webp",
+      "title": "Neutral face"
+    },
+    {
+      "id": 38,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/face_without_mouth_animated.webp",
+      "title": "Face without mouth"
+    },
+    {
+      "id": 39,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/face_in_clouds_animated.webp",
+      "title": "Face in clouds"
+    },
+    {
+      "id": 40,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/smirking_face_animated.webp",
+      "title": "Smirking face"
+    },
+    {
+      "id": 41,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/unamused_face_animated.webp",
+      "title": "Unamused face"
+    },
+    {
+      "id": 42,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/face_with_rolling_eyes_animated.webp",
+      "title": "Face with rolling eyes"
+    },
+    {
+      "id": 43,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/grimacing_face_animated.webp",
+      "title": "Grimacing face"
+    },
+    {
+      "id": 44,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/face_exhaling_animated.webp",
+      "title": "Face exhaling"
+    },
+    {
+      "id": 45,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/lying_face_animated.webp",
+      "title": "Lying face"
+    },
+    {
+      "id": 46,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/shaking_face_animated.webp",
+      "title": "Shaking face"
+    },
+    {
+      "id": 47,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/head_shaking_horizontally_animated.webp",
+      "title": "Head shaking horizontally"
+    },
+    {
+      "id": 48,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/head_shaking_vertically_animated.webp",
+      "title": "Head shaking vertically"
+    },
+    {
+      "id": 49,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/relieved_face_animated.webp",
+      "title": "Relieved face"
+    },
+    {
+      "id": 50,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/pensive_face_animated.webp",
+      "title": "Pensive face"
+    },
+    {
+      "id": 51,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/sleepy_face_animated.webp",
+      "title": "Sleepy face"
+    },
+    {
+      "id": 52,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/drooling_face_animated.webp",
+      "title": "Drooling face"
+    },
+    {
+      "id": 53,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/sleeping_face_animated.webp",
+      "title": "Sleeping face"
+    },
+    {
+      "id": 54,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/face_with_medical_mask_animated.webp",
+      "title": "Face with medical mask"
+    },
+    {
+      "id": 55,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/face_with_thermometer_animated.webp",
+      "title": "Face with thermometer"
+    },
+    {
+      "id": 56,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/face_with_head-bandage_animated.webp",
+      "title": "Face with head-bandage"
+    },
+    {
+      "id": 57,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/nauseated_face_animated.webp",
+      "title": "Nauseated face"
+    },
+    {
+      "id": 58,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/face_vomiting_animated.webp",
+      "title": "Face vomiting"
+    },
+    {
+      "id": 59,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/sneezing_face_animated.webp",
+      "title": "Sneezing face"
+    },
+    {
+      "id": 60,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/hot_face_animated.webp",
+      "title": "Hot face"
+    },
+    {
+      "id": 61,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/cold_face_animated.webp",
+      "title": "Cold face"
+    },
+    {
+      "id": 62,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/woozy_face_animated.webp",
+      "title": "Woozy face"
+    },
+    {
+      "id": 63,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/knocked-out_face_animated.webp",
+      "title": "Knocked-out face"
+    },
+    {
+      "id": 64,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/face_with_spiral_eyes_animated.webp",
+      "title": "Face with spiral eyes"
+    },
+    {
+      "id": 65,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/exploding_head_animated.webp",
+      "title": "Exploding head"
+    },
+    {
+      "id": 66,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/cowboy_hat_face_animated.webp",
+      "title": "Cowboy hat face"
+    },
+    {
+      "id": 67,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/partying_face_animated.webp",
+      "title": "Partying face"
+    },
+    {
+      "id": 68,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/disguised_face_animated.webp",
+      "title": "Disguised face"
+    },
+    {
+      "id": 69,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/smiling_face_with_sunglasses_animated.webp",
+      "title": "Smiling face with sunglasses"
+    },
+    {
+      "id": 70,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/nerd_face_animated.webp",
+      "title": "Nerd face"
+    },
+    {
+      "id": 71,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/face_with_monocle_animated.webp",
+      "title": "Face with monocle"
+    },
+    {
+      "id": 72,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/confused_face_animated.webp",
+      "title": "Confused face"
+    },
+    {
+      "id": 73,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/worried_face_animated.webp",
+      "title": "Worried face"
+    },
+    {
+      "id": 74,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/slightly_frowning_face_animated.webp",
+      "title": "Slightly frowning face"
+    },
+    {
+      "id": 75,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/frowning_face_animated.webp",
+      "title": "Frowning face"
+    },
+    {
+      "id": 76,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/face_with_open_mouth_animated.webp",
+      "title": "Face with open mouth"
+    },
+    {
+      "id": 77,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/hushed_face_animated.webp",
+      "title": "Hushed face"
+    },
+    {
+      "id": 78,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/astonished_face_animated.webp",
+      "title": "Astonished face"
+    },
+    {
+      "id": 79,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/flushed_face_animated.webp",
+      "title": "Flushed face"
+    },
+    {
+      "id": 80,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/pleading_face_animated.webp",
+      "title": "Pleading face"
+    },
+    {
+      "id": 81,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/face_holding_back_tears_animated.webp",
+      "title": "Face holding back tears"
+    },
+    {
+      "id": 82,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/frowning_face_with_open_mouth_animated.webp",
+      "title": "Frowning face with open mouth"
+    },
+    {
+      "id": 83,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/anguished_face_animated.webp",
+      "title": "Anguished face"
+    },
+    {
+      "id": 84,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/fearful_face_animated.webp",
+      "title": "Fearful face"
+    },
+    {
+      "id": 85,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/anxious_face_with_sweat_animated.webp",
+      "title": "Anxious face with sweat"
+    },
+    {
+      "id": 86,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/sad_but_relieved_face_animated.webp",
+      "title": "Sad but relieved face"
+    },
+    {
+      "id": 87,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/crying_face_animated.webp",
+      "title": "Crying face"
+    },
+    {
+      "id": 88,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/loudly_crying_face_animated.webp",
+      "title": "Loudly crying face"
+    },
+    {
+      "id": 89,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/face_screaming_in_fear_animated.webp",
+      "title": "Face screaming in fear"
+    },
+    {
+      "id": 90,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/confounded_face_animated.webp",
+      "title": "Confounded face"
+    },
+    {
+      "id": 91,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/persevering_face_animated.webp",
+      "title": "Persevering face"
+    },
+    {
+      "id": 92,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/disappointed_face_animated.webp",
+      "title": "Disappointed face"
+    },
+    {
+      "id": 93,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/downcast_face_with_sweat_animated.webp",
+      "title": "Downcast face with sweat"
+    },
+    {
+      "id": 94,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/weary_face_animated.webp",
+      "title": "Weary face"
+    },
+    {
+      "id": 95,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/tired_face_animated.webp",
+      "title": "Tired face"
+    },
+    {
+      "id": 96,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/yawning_face_animated.webp",
+      "title": "Yawning face"
+    },
+    {
+      "id": 97,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/face_with_steam_from_nose_animated.webp",
+      "title": "Face with steam from nose"
+    },
+    {
+      "id": 98,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/pouting_face_animated.webp",
+      "title": "Pouting face"
+    },
+    {
+      "id": 99,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/angry_face_animated.webp",
+      "title": "Angry face"
+    },
+    {
+      "id": 100,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/face_with_symbols_on_mouth_animated.webp",
+      "title": "Face with symbols on mouth"
+    },
+    {
+      "id": 101,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/smiling_face_with_horns_animated.webp",
+      "title": "Smiling face with horns"
+    },
+    {
+      "id": 102,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/angry_face_with_horns_animated.webp",
+      "title": "Angry face with horns"
+    },
+    {
+      "id": 103,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/skull_animated.webp",
+      "title": "Skull"
+    },
+    {
+      "id": 104,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/skull_and_crossbones_animated.webp",
+      "title": "Skull and crossbones"
+    },
+    {
+      "id": 105,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/pile_of_poo_animated.webp",
+      "title": "Pile of poo"
+    },
+    {
+      "id": 106,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/clown_face_animated.webp",
+      "title": "Clown face"
+    },
+    {
+      "id": 107,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/ogre_animated.webp",
+      "title": "Ogre"
+    },
+    {
+      "id": 108,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/goblin_animated.webp",
+      "title": "Goblin"
+    },
+    {
+      "id": 109,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/ghost_animated.webp",
+      "title": "Ghost"
+    },
+    {
+      "id": 110,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/alien_animated.webp",
+      "title": "Alien"
+    },
+    {
+      "id": 111,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/alien_monster_animated.webp",
+      "title": "Alien monster"
+    },
+    {
+      "id": 112,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/robot_animated.webp",
+      "title": "Robot"
+    },
+    {
+      "id": 113,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/grinning_cat_animated.webp",
+      "title": "Grinning cat"
+    },
+    {
+      "id": 114,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/grinning_cat_with_smiling_eyes_animated.webp",
+      "title": "Grinning cat with smiling eyes"
+    },
+    {
+      "id": 115,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/cat_with_tears_of_joy_animated.webp",
+      "title": "Cat with tears of joy"
+    },
+    {
+      "id": 116,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/smiling_cat_with_heart-eyes_animated.webp",
+      "title": "Smiling cat with heart-eyes"
+    },
+    {
+      "id": 117,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/cat_with_wry_smile_animated.webp",
+      "title": "Cat with wry smile"
+    },
+    {
+      "id": 118,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/kissing_cat_animated.webp",
+      "title": "Kissing cat"
+    },
+    {
+      "id": 119,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/weary_cat_animated.webp",
+      "title": "Weary cat"
+    },
+    {
+      "id": 120,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/crying_cat_animated.webp",
+      "title": "Crying cat"
+    },
+    {
+      "id": 121,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/see-no-evil_monkey_animated.webp",
+      "title": "See-no-evil monkey"
+    },
+    {
+      "id": 122,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/hear-no-evil_monkey_animated.webp",
+      "title": "Hear-no-evil monkey"
+    },
+    {
+      "id": 123,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/speak-no-evil_monkey_animated.webp",
+      "title": "Speak-no-evil monkey"
+    },
+    {
+      "id": 124,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/love_letter_animated.webp",
+      "title": "Love letter"
+    },
+    {
+      "id": 125,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/heart_with_arrow_animated.webp",
+      "title": "Heart with arrow"
+    },
+    {
+      "id": 126,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/heart_with_ribbon_animated.webp",
+      "title": "Heart with ribbon"
+    },
+    {
+      "id": 127,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/sparkling_heart_animated.webp",
+      "title": "Sparkling heart"
+    },
+    {
+      "id": 128,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/growing_heart_animated.webp",
+      "title": "Growing heart"
+    },
+    {
+      "id": 129,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/beating_heart_animated.webp",
+      "title": "Beating heart"
+    },
+    {
+      "id": 130,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/revolving_hearts_animated.webp",
+      "title": "Revolving hearts"
+    },
+    {
+      "id": 131,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/two_hearts_animated.webp",
+      "title": "Two hearts"
+    },
+    {
+      "id": 132,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/heart_decoration_animated.webp",
+      "title": "Heart decoration"
+    },
+    {
+      "id": 133,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/heart_exclamation_animated.webp",
+      "title": "Heart exclamation"
+    },
+    {
+      "id": 134,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/broken_heart_animated.webp",
+      "title": "Broken heart"
+    },
+    {
+      "id": 135,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/heart_on_fire_animated.webp",
+      "title": "Heart on fire"
+    },
+    {
+      "id": 136,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/mending_heart_animated.webp",
+      "title": "Mending heart"
+    },
+    {
+      "id": 137,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/red_heart_animated.webp",
+      "title": "Red heart"
+    },
+    {
+      "id": 138,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/pink_heart_animated.webp",
+      "title": "Pink heart"
+    },
+    {
+      "id": 139,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/orange_heart_animated.webp",
+      "title": "Orange heart"
+    },
+    {
+      "id": 140,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/yellow_heart_animated.webp",
+      "title": "Yellow heart"
+    },
+    {
+      "id": 141,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/green_heart_animated.webp",
+      "title": "Green heart"
+    },
+    {
+      "id": 142,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/blue_heart_animated.webp",
+      "title": "Blue heart"
+    },
+    {
+      "id": 143,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/light_blue_heart_animated.webp",
+      "title": "Light blue heart"
+    },
+    {
+      "id": 144,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/purple_heart_animated.webp",
+      "title": "Purple heart"
+    },
+    {
+      "id": 145,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/brown_heart_animated.webp",
+      "title": "Brown heart"
+    },
+    {
+      "id": 146,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/black_heart_animated.webp",
+      "title": "Black heart"
+    },
+    {
+      "id": 147,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/grey_heart_animated.webp",
+      "title": "Grey heart"
+    },
+    {
+      "id": 148,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/white_heart_animated.webp",
+      "title": "White heart"
+    },
+    {
+      "id": 149,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/hundred_points_animated.webp",
+      "title": "Hundred points"
+    },
+    {
+      "id": 150,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/zzz_animated.webp",
+      "title": "Zzz"
+    },
+    {
+      "id": 151,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/mechanical_arm_animated.webp",
+      "title": "Mechanical arm"
+    },
+    {
+      "id": 152,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/mechanical_leg_animated.webp",
+      "title": "Mechanical leg"
+    },
+    {
+      "id": 153,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/brain_animated.webp",
+      "title": "Brain"
+    },
+    {
+      "id": 154,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/anatomical_heart_animated.webp",
+      "title": "Anatomical heart"
+    },
+    {
+      "id": 155,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/lungs_animated.webp",
+      "title": "Lungs"
+    },
+    {
+      "id": 156,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/tooth_animated.webp",
+      "title": "Tooth"
+    },
+    {
+      "id": 157,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/bone_animated.webp",
+      "title": "Bone"
+    },
+    {
+      "id": 158,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/eyes_animated.webp",
+      "title": "Eyes"
+    },
+    {
+      "id": 159,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/eye_animated.webp",
+      "title": "Eye"
+    },
+    {
+      "id": 160,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/tongue_animated.webp",
+      "title": "Tongue"
+    },
+    {
+      "id": 161,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/mouth_animated.webp",
+      "title": "Mouth"
+    },
+    {
+      "id": 162,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/man_genie_animated.webp",
+      "title": "Man genie"
+    },
+    {
+      "id": 163,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/woman_genie_animated.webp",
+      "title": "Woman genie"
+    },
+    {
+      "id": 164,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/person_zombie_animated.webp",
+      "title": "Person zombie"
+    },
+    {
+      "id": 165,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/man_zombie_animated.webp",
+      "title": "Man zombie"
+    },
+    {
+      "id": 166,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/woman_zombie_animated.webp",
+      "title": "Woman zombie"
+    },
+    {
+      "id": 167,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/person_fencing_animated.webp",
+      "title": "Person fencing"
+    },
+    {
+      "id": 168,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/speaking_head_animated.webp",
+      "title": "Speaking head"
+    },
+    {
+      "id": 169,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/bust_in_silhouette_animated.webp",
+      "title": "Bust in silhouette"
+    },
+    {
+      "id": 170,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/busts_in_silhouette_animated.webp",
+      "title": "Busts in silhouette"
+    },
+    {
+      "id": 171,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/people_hugging_animated.webp",
+      "title": "People hugging"
+    },
+    {
+      "id": 172,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/footprints_animated.webp",
+      "title": "Footprints"
+    },
+    {
+      "id": 173,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/monkey_face_animated.webp",
+      "title": "Monkey face"
+    },
+    {
+      "id": 174,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/monkey_animated.webp",
+      "title": "Monkey"
+    },
+    {
+      "id": 175,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/gorilla_animated.webp",
+      "title": "Gorilla"
+    },
+    {
+      "id": 176,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/orangutan_animated.webp",
+      "title": "Orangutan"
+    },
+    {
+      "id": 177,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/dog_face_animated.webp",
+      "title": "Dog face"
+    },
+    {
+      "id": 178,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/dog_animated.webp",
+      "title": "Dog"
+    },
+    {
+      "id": 179,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/guide_dog_animated.webp",
+      "title": "Guide dog"
+    },
+    {
+      "id": 180,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/service_dog_animated.webp",
+      "title": "Service dog"
+    },
+    {
+      "id": 181,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/poodle_animated.webp",
+      "title": "Poodle"
+    },
+    {
+      "id": 182,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/wolf_animated.webp",
+      "title": "Wolf"
+    },
+    {
+      "id": 183,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/fox_animated.webp",
+      "title": "Fox"
+    },
+    {
+      "id": 184,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/raccoon_animated.webp",
+      "title": "Raccoon"
+    },
+    {
+      "id": 185,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/cat_face_animated.webp",
+      "title": "Cat face"
+    },
+    {
+      "id": 186,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/cat_animated.webp",
+      "title": "Cat"
+    },
+    {
+      "id": 187,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/black_cat_animated.webp",
+      "title": "Black cat"
+    },
+    {
+      "id": 188,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/lion_animated.webp",
+      "title": "Lion"
+    },
+    {
+      "id": 189,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/tiger_face_animated.webp",
+      "title": "Tiger face"
+    },
+    {
+      "id": 190,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/tiger_animated.webp",
+      "title": "Tiger"
+    },
+    {
+      "id": 191,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/leopard_animated.webp",
+      "title": "Leopard"
+    },
+    {
+      "id": 192,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/horse_face_animated.webp",
+      "title": "Horse face"
+    },
+    {
+      "id": 193,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/moose_animated.webp",
+      "title": "Moose"
+    },
+    {
+      "id": 194,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/donkey_animated.webp",
+      "title": "Donkey"
+    },
+    {
+      "id": 195,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/horse_animated.webp",
+      "title": "Horse"
+    },
+    {
+      "id": 196,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/unicorn_animated.webp",
+      "title": "Unicorn"
+    },
+    {
+      "id": 197,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/zebra_animated.webp",
+      "title": "Zebra"
+    },
+    {
+      "id": 198,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/deer_animated.webp",
+      "title": "Deer"
+    },
+    {
+      "id": 199,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/bison_animated.webp",
+      "title": "Bison"
+    },
+    {
+      "id": 200,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/cow_face_animated.webp",
+      "title": "Cow face"
+    },
+    {
+      "id": 201,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/ox_animated.webp",
+      "title": "Ox"
+    },
+    {
+      "id": 202,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/water_buffalo_animated.webp",
+      "title": "Water buffalo"
+    },
+    {
+      "id": 203,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/cow_animated.webp",
+      "title": "Cow"
+    },
+    {
+      "id": 204,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/pig_face_animated.webp",
+      "title": "Pig face"
+    },
+    {
+      "id": 205,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/pig_animated.webp",
+      "title": "Pig"
+    },
+    {
+      "id": 206,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/boar_animated.webp",
+      "title": "Boar"
+    },
+    {
+      "id": 207,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/pig_nose_animated.webp",
+      "title": "Pig nose"
+    },
+    {
+      "id": 208,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/ram_animated.webp",
+      "title": "Ram"
+    },
+    {
+      "id": 209,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/ewe_animated.webp",
+      "title": "Ewe"
+    },
+    {
+      "id": 210,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/goat_animated.webp",
+      "title": "Goat"
+    },
+    {
+      "id": 211,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/camel_animated.webp",
+      "title": "Camel"
+    },
+    {
+      "id": 212,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/two-hump_camel_animated.webp",
+      "title": "Two-hump camel"
+    },
+    {
+      "id": 213,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/llama_animated.webp",
+      "title": "Llama"
+    },
+    {
+      "id": 214,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/giraffe_animated.webp",
+      "title": "Giraffe"
+    },
+    {
+      "id": 215,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/elephant_animated.webp",
+      "title": "Elephant"
+    },
+    {
+      "id": 216,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/mammoth_animated.webp",
+      "title": "Mammoth"
+    },
+    {
+      "id": 217,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/rhinoceros_animated.webp",
+      "title": "Rhinoceros"
+    },
+    {
+      "id": 218,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/hippopotamus_animated.webp",
+      "title": "Hippopotamus"
+    },
+    {
+      "id": 219,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/mouse_face_animated.webp",
+      "title": "Mouse face"
+    },
+    {
+      "id": 220,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/mouse_animated.webp",
+      "title": "Mouse"
+    },
+    {
+      "id": 221,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/rat_animated.webp",
+      "title": "Rat"
+    },
+    {
+      "id": 222,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/hamster_animated.webp",
+      "title": "Hamster"
+    },
+    {
+      "id": 223,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/rabbit_face_animated.webp",
+      "title": "Rabbit face"
+    },
+    {
+      "id": 224,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/rabbit_animated.webp",
+      "title": "Rabbit"
+    },
+    {
+      "id": 225,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/chipmunk_animated.webp",
+      "title": "Chipmunk"
+    },
+    {
+      "id": 226,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/beaver_animated.webp",
+      "title": "Beaver"
+    },
+    {
+      "id": 227,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/hedgehog_animated.webp",
+      "title": "Hedgehog"
+    },
+    {
+      "id": 228,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/bat_animated.webp",
+      "title": "Bat"
+    },
+    {
+      "id": 229,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/bear_animated.webp",
+      "title": "Bear"
+    },
+    {
+      "id": 230,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/polar_bear_animated.webp",
+      "title": "Polar bear"
+    },
+    {
+      "id": 231,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/koala_animated.webp",
+      "title": "Koala"
+    },
+    {
+      "id": 232,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/panda_animated.webp",
+      "title": "Panda"
+    },
+    {
+      "id": 233,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/sloth_animated.webp",
+      "title": "Sloth"
+    },
+    {
+      "id": 234,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/otter_animated.webp",
+      "title": "Otter"
+    },
+    {
+      "id": 235,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/skunk_animated.webp",
+      "title": "Skunk"
+    },
+    {
+      "id": 236,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/kangaroo_animated.webp",
+      "title": "Kangaroo"
+    },
+    {
+      "id": 237,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/badger_animated.webp",
+      "title": "Badger"
+    },
+    {
+      "id": 238,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/paw_prints_animated.webp",
+      "title": "Paw prints"
+    },
+    {
+      "id": 239,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/turkey_animated.webp",
+      "title": "Turkey"
+    },
+    {
+      "id": 240,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/chicken_animated.webp",
+      "title": "Chicken"
+    },
+    {
+      "id": 241,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/rooster_animated.webp",
+      "title": "Rooster"
+    },
+    {
+      "id": 242,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/hatching_chick_animated.webp",
+      "title": "Hatching chick"
+    },
+    {
+      "id": 243,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/baby_chick_animated.webp",
+      "title": "Baby chick"
+    },
+    {
+      "id": 244,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/front-facing_baby_chick_animated.webp",
+      "title": "Front-facing baby chick"
+    },
+    {
+      "id": 245,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/bird_animated.webp",
+      "title": "Bird"
+    },
+    {
+      "id": 246,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/penguin_animated.webp",
+      "title": "Penguin"
+    },
+    {
+      "id": 247,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/dove_animated.webp",
+      "title": "Dove"
+    },
+    {
+      "id": 248,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/eagle_animated.webp",
+      "title": "Eagle"
+    },
+    {
+      "id": 249,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/duck_animated.webp",
+      "title": "Duck"
+    },
+    {
+      "id": 250,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/swan_animated.webp",
+      "title": "Swan"
+    },
+    {
+      "id": 251,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/owl_animated.webp",
+      "title": "Owl"
+    },
+    {
+      "id": 252,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/dodo_animated.webp",
+      "title": "Dodo"
+    },
+    {
+      "id": 253,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/flamingo_animated.webp",
+      "title": "Flamingo"
+    },
+    {
+      "id": 254,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/peacock_animated.webp",
+      "title": "Peacock"
+    },
+    {
+      "id": 255,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/parrot_animated.webp",
+      "title": "Parrot"
+    },
+    {
+      "id": 256,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/wing_animated.webp",
+      "title": "Wing"
+    },
+    {
+      "id": 257,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/goose_animated.webp",
+      "title": "Goose"
+    },
+    {
+      "id": 258,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/frog_animated.webp",
+      "title": "Frog"
+    },
+    {
+      "id": 259,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/crocodile_animated.webp",
+      "title": "Crocodile"
+    },
+    {
+      "id": 260,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/turtle_animated.webp",
+      "title": "Turtle"
+    },
+    {
+      "id": 261,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/lizard_animated.webp",
+      "title": "Lizard"
+    },
+    {
+      "id": 262,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/snake_animated.webp",
+      "title": "Snake"
+    },
+    {
+      "id": 263,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/dragon_face_animated.webp",
+      "title": "Dragon face"
+    },
+    {
+      "id": 264,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/dragon_animated.webp",
+      "title": "Dragon"
+    },
+    {
+      "id": 265,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/sauropod_animated.webp",
+      "title": "Sauropod"
+    },
+    {
+      "id": 266,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/t-rex_animated.webp",
+      "title": "T-rex"
+    },
+    {
+      "id": 267,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/spouting_whale_animated.webp",
+      "title": "Spouting whale"
+    },
+    {
+      "id": 268,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/whale_animated.webp",
+      "title": "Whale"
+    },
+    {
+      "id": 269,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/dolphin_animated.webp",
+      "title": "Dolphin"
+    },
+    {
+      "id": 270,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/seal_animated.webp",
+      "title": "Seal"
+    },
+    {
+      "id": 271,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/fish_animated.webp",
+      "title": "Fish"
+    },
+    {
+      "id": 272,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/tropical_fish_animated.webp",
+      "title": "Tropical fish"
+    },
+    {
+      "id": 273,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/blowfish_animated.webp",
+      "title": "Blowfish"
+    },
+    {
+      "id": 274,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/shark_animated.webp",
+      "title": "Shark"
+    },
+    {
+      "id": 275,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/octopus_animated.webp",
+      "title": "Octopus"
+    },
+    {
+      "id": 276,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/spiral_shell_animated.webp",
+      "title": "Spiral shell"
+    },
+    {
+      "id": 277,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/jellyfish_animated.webp",
+      "title": "Jellyfish"
+    },
+    {
+      "id": 278,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/crab_animated.webp",
+      "title": "Crab"
+    },
+    {
+      "id": 279,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/lobster_animated.webp",
+      "title": "Lobster"
+    },
+    {
+      "id": 280,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/shrimp_animated.webp",
+      "title": "Shrimp"
+    },
+    {
+      "id": 281,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/squid_animated.webp",
+      "title": "Squid"
+    },
+    {
+      "id": 282,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/snail_animated.webp",
+      "title": "Snail"
+    },
+    {
+      "id": 283,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/butterfly_animated.webp",
+      "title": "Butterfly"
+    },
+    {
+      "id": 284,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/bug_animated.webp",
+      "title": "Bug"
+    },
+    {
+      "id": 285,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/ant_animated.webp",
+      "title": "Ant"
+    },
+    {
+      "id": 286,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/honeybee_animated.webp",
+      "title": "Honeybee"
+    },
+    {
+      "id": 287,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/beetle_animated.webp",
+      "title": "Beetle"
+    },
+    {
+      "id": 288,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/lady_beetle_animated.webp",
+      "title": "Lady beetle"
+    },
+    {
+      "id": 289,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/cricket_animated.webp",
+      "title": "Cricket"
+    },
+    {
+      "id": 290,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/cockroach_animated.webp",
+      "title": "Cockroach"
+    },
+    {
+      "id": 291,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/spider_animated.webp",
+      "title": "Spider"
+    },
+    {
+      "id": 292,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/spider_web_animated.webp",
+      "title": "Spider web"
+    },
+    {
+      "id": 293,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/scorpion_animated.webp",
+      "title": "Scorpion"
+    },
+    {
+      "id": 294,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/mosquito_animated.webp",
+      "title": "Mosquito"
+    },
+    {
+      "id": 295,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/fly_animated.webp",
+      "title": "Fly"
+    },
+    {
+      "id": 296,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/worm_animated.webp",
+      "title": "Worm"
+    },
+    {
+      "id": 297,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/microbe_animated.webp",
+      "title": "Microbe"
+    },
+    {
+      "id": 298,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/wilted_flower_animated.webp",
+      "title": "Wilted flower"
+    },
+    {
+      "id": 299,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/leaf_fluttering_in_wind_animated.webp",
+      "title": "Leaf fluttering in wind"
+    },
+    {
+      "id": 300,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/birthday_cake_animated.webp",
+      "title": "Birthday cake"
+    },
+    {
+      "id": 301,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/hot_beverage_animated.webp",
+      "title": "Hot beverage"
+    },
+    {
+      "id": 302,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/teacup_without_handle_animated.webp",
+      "title": "Teacup without handle"
+    },
+    {
+      "id": 303,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/bottle_with_popping_cork_animated.webp",
+      "title": "Bottle with popping cork"
+    },
+    {
+      "id": 304,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/cocktail_glass_animated.webp",
+      "title": "Cocktail glass"
+    },
+    {
+      "id": 305,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/tropical_drink_animated.webp",
+      "title": "Tropical drink"
+    },
+    {
+      "id": 306,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/beer_mug_animated.webp",
+      "title": "Beer mug"
+    },
+    {
+      "id": 307,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/clinking_beer_mugs_animated.webp",
+      "title": "Clinking beer mugs"
+    },
+    {
+      "id": 308,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/clinking_glasses_animated.webp",
+      "title": "Clinking glasses"
+    },
+    {
+      "id": 309,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/tumbler_glass_animated.webp",
+      "title": "Tumbler glass"
+    },
+    {
+      "id": 310,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/compass_animated.webp",
+      "title": "Compass"
+    },
+    {
+      "id": 311,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/wood_animated.webp",
+      "title": "Wood"
+    },
+    {
+      "id": 312,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/hut_animated.webp",
+      "title": "Hut"
+    },
+    {
+      "id": 313,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/fountain_animated.webp",
+      "title": "Fountain"
+    },
+    {
+      "id": 314,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/ferris_wheel_animated.webp",
+      "title": "Ferris wheel"
+    },
+    {
+      "id": 315,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/roller_coaster_animated.webp",
+      "title": "Roller coaster"
+    },
+    {
+      "id": 316,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/barber_pole_animated.webp",
+      "title": "Barber pole"
+    },
+    {
+      "id": 317,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/locomotive_animated.webp",
+      "title": "Locomotive"
+    },
+    {
+      "id": 318,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/light_rail_animated.webp",
+      "title": "Light rail"
+    },
+    {
+      "id": 319,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/monorail_animated.webp",
+      "title": "Monorail"
+    },
+    {
+      "id": 320,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/tram_car_animated.webp",
+      "title": "Tram car"
+    },
+    {
+      "id": 321,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/bus_animated.webp",
+      "title": "Bus"
+    },
+    {
+      "id": 322,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/trolleybus_animated.webp",
+      "title": "Trolleybus"
+    },
+    {
+      "id": 323,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/minibus_animated.webp",
+      "title": "Minibus"
+    },
+    {
+      "id": 324,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/ambulance_animated.webp",
+      "title": "Ambulance"
+    },
+    {
+      "id": 325,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/fire_engine_animated.webp",
+      "title": "Fire engine"
+    },
+    {
+      "id": 326,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/police_car_animated.webp",
+      "title": "Police car"
+    },
+    {
+      "id": 327,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/oncoming_police_car_animated.webp",
+      "title": "Oncoming police car"
+    },
+    {
+      "id": 328,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/taxi_animated.webp",
+      "title": "Taxi"
+    },
+    {
+      "id": 329,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/oncoming_taxi_animated.webp",
+      "title": "Oncoming taxi"
+    },
+    {
+      "id": 330,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/automobile_animated.webp",
+      "title": "Automobile"
+    },
+    {
+      "id": 331,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/oncoming_automobile_animated.webp",
+      "title": "Oncoming automobile"
+    },
+    {
+      "id": 332,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/sport_utility_vehicle_animated.webp",
+      "title": "Sport utility vehicle"
+    },
+    {
+      "id": 333,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/delivery_truck_animated.webp",
+      "title": "Delivery truck"
+    },
+    {
+      "id": 334,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/articulated_lorry_animated.webp",
+      "title": "Articulated lorry"
+    },
+    {
+      "id": 335,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/tractor_animated.webp",
+      "title": "Tractor"
+    },
+    {
+      "id": 336,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/racing_car_animated.webp",
+      "title": "Racing car"
+    },
+    {
+      "id": 337,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/motorcycle_animated.webp",
+      "title": "Motorcycle"
+    },
+    {
+      "id": 338,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/auto_rickshaw_animated.webp",
+      "title": "Auto rickshaw"
+    },
+    {
+      "id": 339,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/roller_skate_animated.webp",
+      "title": "Roller skate"
+    },
+    {
+      "id": 340,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/sailboat_animated.webp",
+      "title": "Sailboat"
+    },
+    {
+      "id": 341,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/canoe_animated.webp",
+      "title": "Canoe"
+    },
+    {
+      "id": 342,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/speedboat_animated.webp",
+      "title": "Speedboat"
+    },
+    {
+      "id": 343,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/passenger_ship_animated.webp",
+      "title": "Passenger ship"
+    },
+    {
+      "id": 344,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/ferry_animated.webp",
+      "title": "Ferry"
+    },
+    {
+      "id": 345,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/motor_boat_animated.webp",
+      "title": "Motor boat"
+    },
+    {
+      "id": 346,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/ship_animated.webp",
+      "title": "Ship"
+    },
+    {
+      "id": 347,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/airplane_animated.webp",
+      "title": "Airplane"
+    },
+    {
+      "id": 348,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/small_airplane_animated.webp",
+      "title": "Small airplane"
+    },
+    {
+      "id": 349,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/airplane_departure_animated.webp",
+      "title": "Airplane departure"
+    },
+    {
+      "id": 350,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/airplane_arrival_animated.webp",
+      "title": "Airplane arrival"
+    },
+    {
+      "id": 351,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/parachute_animated.webp",
+      "title": "Parachute"
+    },
+    {
+      "id": 352,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/seat_animated.webp",
+      "title": "Seat"
+    },
+    {
+      "id": 353,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/helicopter_animated.webp",
+      "title": "Helicopter"
+    },
+    {
+      "id": 354,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/suspension_railway_animated.webp",
+      "title": "Suspension railway"
+    },
+    {
+      "id": 355,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/mountain_cableway_animated.webp",
+      "title": "Mountain cableway"
+    },
+    {
+      "id": 356,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/aerial_tramway_animated.webp",
+      "title": "Aerial tramway"
+    },
+    {
+      "id": 357,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/rocket_animated.webp",
+      "title": "Rocket"
+    },
+    {
+      "id": 358,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/flying_saucer_animated.webp",
+      "title": "Flying saucer"
+    },
+    {
+      "id": 359,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/hourglass_done_animated.webp",
+      "title": "Hourglass done"
+    },
+    {
+      "id": 360,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/hourglass_not_done_animated.webp",
+      "title": "Hourglass not done"
+    },
+    {
+      "id": 361,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/watch_animated.webp",
+      "title": "Watch"
+    },
+    {
+      "id": 362,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/alarm_clock_animated.webp",
+      "title": "Alarm clock"
+    },
+    {
+      "id": 363,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/stopwatch_animated.webp",
+      "title": "Stopwatch"
+    },
+    {
+      "id": 364,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/timer_clock_animated.webp",
+      "title": "Timer clock"
+    },
+    {
+      "id": 365,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/mantelpiece_clock_animated.webp",
+      "title": "Mantelpiece clock"
+    },
+    {
+      "id": 366,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/twelve_oclock_animated.webp",
+      "title": "Twelve oclock"
+    },
+    {
+      "id": 367,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/twelve-thirty_animated.webp",
+      "title": "Twelve-thirty"
+    },
+    {
+      "id": 368,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/one_oclock_animated.webp",
+      "title": "One oclock"
+    },
+    {
+      "id": 369,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/one-thirty_animated.webp",
+      "title": "One-thirty"
+    },
+    {
+      "id": 370,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/two_oclock_animated.webp",
+      "title": "Two oclock"
+    },
+    {
+      "id": 371,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/two-thirty_animated.webp",
+      "title": "Two-thirty"
+    },
+    {
+      "id": 372,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/three_oclock_animated.webp",
+      "title": "Three oclock"
+    },
+    {
+      "id": 373,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/three-thirty_animated.webp",
+      "title": "Three-thirty"
+    },
+    {
+      "id": 374,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/four_oclock_animated.webp",
+      "title": "Four oclock"
+    },
+    {
+      "id": 375,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/four-thirty_animated.webp",
+      "title": "Four-thirty"
+    },
+    {
+      "id": 376,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/five_oclock_animated.webp",
+      "title": "Five oclock"
+    },
+    {
+      "id": 377,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/five-thirty_animated.webp",
+      "title": "Five-thirty"
+    },
+    {
+      "id": 378,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/six_oclock_animated.webp",
+      "title": "Six oclock"
+    },
+    {
+      "id": 379,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/six-thirty_animated.webp",
+      "title": "Six-thirty"
+    },
+    {
+      "id": 380,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/seven_oclock_animated.webp",
+      "title": "Seven oclock"
+    },
+    {
+      "id": 381,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/seven-thirty_animated.webp",
+      "title": "Seven-thirty"
+    },
+    {
+      "id": 382,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/eight_oclock_animated.webp",
+      "title": "Eight oclock"
+    },
+    {
+      "id": 383,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/eight-thirty_animated.webp",
+      "title": "Eight-thirty"
+    },
+    {
+      "id": 384,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/nine_oclock_animated.webp",
+      "title": "Nine oclock"
+    },
+    {
+      "id": 385,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/nine-thirty_animated.webp",
+      "title": "Nine-thirty"
+    },
+    {
+      "id": 386,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/ten_oclock_animated.webp",
+      "title": "Ten oclock"
+    },
+    {
+      "id": 387,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/ten-thirty_animated.webp",
+      "title": "Ten-thirty"
+    },
+    {
+      "id": 388,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/eleven_oclock_animated.webp",
+      "title": "Eleven oclock"
+    },
+    {
+      "id": 389,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/eleven-thirty_animated.webp",
+      "title": "Eleven-thirty"
+    },
+    {
+      "id": 390,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/new_moon_face_animated.webp",
+      "title": "New moon face"
+    },
+    {
+      "id": 391,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/first_quarter_moon_face_animated.webp",
+      "title": "First quarter moon face"
+    },
+    {
+      "id": 392,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/last_quarter_moon_face_animated.webp",
+      "title": "Last quarter moon face"
+    },
+    {
+      "id": 393,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/sun_animated.webp",
+      "title": "Sun"
+    },
+    {
+      "id": 394,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/full_moon_face_animated.webp",
+      "title": "Full moon face"
+    },
+    {
+      "id": 395,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/sun_with_face_animated.webp",
+      "title": "Sun with face"
+    },
+    {
+      "id": 396,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/ringed_planet_animated.webp",
+      "title": "Ringed planet"
+    },
+    {
+      "id": 397,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/star_animated.webp",
+      "title": "Star"
+    },
+    {
+      "id": 398,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/glowing_star_animated.webp",
+      "title": "Glowing star"
+    },
+    {
+      "id": 399,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/shooting_star_animated.webp",
+      "title": "Shooting star"
+    },
+    {
+      "id": 400,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/milky_way_animated.webp",
+      "title": "Milky way"
+    },
+    {
+      "id": 401,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/cloud_animated.webp",
+      "title": "Cloud"
+    },
+    {
+      "id": 402,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/sun_behind_cloud_animated.webp",
+      "title": "Sun behind cloud"
+    },
+    {
+      "id": 403,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/cloud_with_lightning_and_rain_animated.webp",
+      "title": "Cloud with lightning and rain"
+    },
+    {
+      "id": 404,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/sun_behind_small_cloud_animated.webp",
+      "title": "Sun behind small cloud"
+    },
+    {
+      "id": 405,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/sun_behind_large_cloud_animated.webp",
+      "title": "Sun behind large cloud"
+    },
+    {
+      "id": 406,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/sun_behind_rain_cloud_animated.webp",
+      "title": "Sun behind rain cloud"
+    },
+    {
+      "id": 407,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/cloud_with_rain_animated.webp",
+      "title": "Cloud with rain"
+    },
+    {
+      "id": 408,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/cloud_with_snow_animated.webp",
+      "title": "Cloud with snow"
+    },
+    {
+      "id": 409,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/cloud_with_lightning_animated.webp",
+      "title": "Cloud with lightning"
+    },
+    {
+      "id": 410,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/tornado_animated.webp",
+      "title": "Tornado"
+    },
+    {
+      "id": 411,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/fog_animated.webp",
+      "title": "Fog"
+    },
+    {
+      "id": 412,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/wind_face_animated.webp",
+      "title": "Wind face"
+    },
+    {
+      "id": 413,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/cyclone_animated.webp",
+      "title": "Cyclone"
+    },
+    {
+      "id": 414,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/rainbow_animated.webp",
+      "title": "Rainbow"
+    },
+    {
+      "id": 415,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/closed_umbrella_animated.webp",
+      "title": "Closed umbrella"
+    },
+    {
+      "id": 416,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/umbrella_animated.webp",
+      "title": "Umbrella"
+    },
+    {
+      "id": 417,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/umbrella_with_rain_drops_animated.webp",
+      "title": "Umbrella with rain drops"
+    },
+    {
+      "id": 418,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/high_voltage_animated.webp",
+      "title": "High voltage"
+    },
+    {
+      "id": 419,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/snowflake_animated.webp",
+      "title": "Snowflake"
+    },
+    {
+      "id": 420,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/snowman_animated.webp",
+      "title": "Snowman"
+    },
+    {
+      "id": 421,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/snowman_without_snow_animated.webp",
+      "title": "Snowman without snow"
+    },
+    {
+      "id": 422,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/comet_animated.webp",
+      "title": "Comet"
+    },
+    {
+      "id": 423,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/fire_animated.webp",
+      "title": "Fire"
+    },
+    {
+      "id": 424,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/droplet_animated.webp",
+      "title": "Droplet"
+    },
+    {
+      "id": 425,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/water_wave_animated.webp",
+      "title": "Water wave"
+    },
+    {
+      "id": 426,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/jack-o-lantern_animated.webp",
+      "title": "Jack-o-lantern"
+    },
+    {
+      "id": 427,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/christmas_tree_animated.webp",
+      "title": "Christmas tree"
+    },
+    {
+      "id": 428,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/party_popper_animated.webp",
+      "title": "Party popper"
+    },
+    {
+      "id": 429,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/crystal_ball_animated.webp",
+      "title": "Crystal ball"
+    },
+    {
+      "id": 430,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/teddy_bear_animated.webp",
+      "title": "Teddy bear"
+    },
+    {
+      "id": 431,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/musical_notes_animated.webp",
+      "title": "Musical notes"
+    },
+    {
+      "id": 432,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/maracas_animated.webp",
+      "title": "Maracas"
+    },
+    {
+      "id": 433,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/telephone_receiver_animated.webp",
+      "title": "Telephone receiver"
+    },
+    {
+      "id": 434,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/camera_with_flash_animated.webp",
+      "title": "Camera with flash"
+    },
+    {
+      "id": 435,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/spiral_calendar_animated.webp",
+      "title": "Spiral calendar"
+    },
+    {
+      "id": 436,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/bomb_animated.webp",
+      "title": "Bomb"
+    },
+    {
+      "id": 437,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/chequered_flag_animated.webp",
+      "title": "Chequered flag"
+    },
+    {
+      "id": 438,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/triangular_flag_animated.webp",
+      "title": "Triangular flag"
+    },
+    {
+      "id": 439,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/crossed_flags_animated.webp",
+      "title": "Crossed flags"
+    },
+    {
+      "id": 440,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/black_flag_animated.webp",
+      "title": "Black flag"
+    },
+    {
+      "id": 441,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/white_flag_animated.webp",
+      "title": "White flag"
+    },
+    {
+      "id": 442,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/rainbow_flag_animated.webp",
+      "title": "Rainbow flag"
+    },
+    {
+      "id": 443,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/transgender_flag_animated.webp",
+      "title": "Transgender flag"
+    },
+    {
+      "id": 444,
+      "type": "url",
+      "value": "https://cdn.jsdelivr.net/gh/alcalogica/fluent-animated-webp@v1.0.0/pirate_flag_animated.webp",
+      "title": "Pirate flag"
+    }
+  ]
+}
