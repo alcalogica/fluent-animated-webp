@@ -40,8 +40,6 @@ All use and redistribution are subject to the terms of the MIT License.
 
 The original copyright notice and license text must accompany distributed copies or substantial portions of the licensed material.
 
-The MIT License does not require a visible attribution label next to each displayed emoji.
-
 License
 
 MIT License
