@@ -1,0 +1,41 @@
+Microsoft Fluent Emoji Animated
+================================
+
+ORIGINAL ARTWORK AND ANIMATIONS
+
+Copyright (c) Microsoft Corporation.
+
+Project: Fluent Emoji Animated
+Original source:
+https://github.com/microsoft/fluentui-emoji-animated
+
+License: MIT License
+Original license:
+https://github.com/microsoft/fluentui-emoji-animated/blob/main/LICENSE
+
+
+MODIFICATIONS
+
+Prepared by alcalogica.
+
+- Selected images from the original Microsoft collection.
+- Resized images while preserving their original proportions.
+- Converted APNG images to animated WebP.
+- Applied lossless WebP compression.
+- Optimized images for use as online emoticons and reactions.
+
+
+LICENSING
+
+The modified images are distributed under the MIT License.
+
+The original Microsoft copyright notice and the full license text are preserved in the accompanying LICENSE file.
+
+Personal and commercial use, modification and redistribution are permitted, subject to the terms of the MIT License.
+
+
+DISCLAIMER
+
+This is an independent project and is not affiliated with, sponsored by or endorsed by Microsoft.
+
+All original artwork and animations are credited to Microsoft Corporation.
